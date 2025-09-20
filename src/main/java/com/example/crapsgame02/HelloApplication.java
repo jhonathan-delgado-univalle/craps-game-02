@@ -1,6 +1,8 @@
 package com.example.crapsgame02;
 
 import com.example.crapsgame02.models.AlertBox;
+import com.example.crapsgame02.views.GameView;
+import com.example.crapsgame02.views.WelcomeView;
 import javafx.application.Application;
 import javafx.event.ActionEvent;
 import javafx.event.EventHandler;
@@ -18,7 +20,7 @@ import java.io.IOException;
 public class HelloApplication extends Application {
     @Override
     public void start(Stage stage) throws IOException {
-        stage.setTitle("Craps Game");
+        // stage.setTitle("Craps Game");
 
         /*
         Text text = new Text("Hello Craps Game!");
@@ -40,7 +42,7 @@ public class HelloApplication extends Application {
         stage.show();
         */
 
-
+        /*
         FXMLLoader fxmlLoader = new FXMLLoader(
                 getClass().getResource("/com/example/crapsgame02/game-view.fxml")
         );
@@ -48,6 +50,10 @@ public class HelloApplication extends Application {
         Scene scene = new Scene(root);
         stage.setScene(scene);
         stage.show();
+        */
+
+        WelcomeView welcomeView = WelcomeView.getInstance();
+        welcomeView.show();
 
     }
 
